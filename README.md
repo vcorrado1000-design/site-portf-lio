@@ -13,6 +13,8 @@ Nesse curso voce vai dorminar todo **git** e **github** _do zero ao profissional
 
 
 1. Comecando com GIT.
+        1. O que é git
+        2. Instalando o git na maquina.
 2. Apredendo sobre branches.
 3. GIT avançado.
 4. Usando github de forma profissonal.
