@@ -12,6 +12,12 @@ Nesse curso voce vai dorminar todo **git** e **github** _do zero ao profissional
 * Usando github de forma profissional.
 
 
+1. Comecando com GIT.
+2. Apredendo sobre branches.
+3. GIT avançado.
+4. Usando github de forma profissonal.
+
+
 
 
 
