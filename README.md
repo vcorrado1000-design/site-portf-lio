@@ -32,4 +32,31 @@ Nesse curso voce vai dorminar todo **git** e **github** _do zero ao profissional
 >
 >Segunda area destacada 
 
+**comando para rodar o projeto**
+```
+nmp start
+```
+**Exemplo de uso do script:**
+
+```js
+function showname(name){
+        return 'Bemm vindo: ' + name;
+}
+```
+
+**Uso do componente HTML:**
+```html
+<h1>
+        Titulo do projeto
+        <span>Curso Git<span>
+</h1>
+```
+
+**CSS padrao do projeto:**
+```css
+.titulo{
+        background-color:###FFF;
+        color: #FF0000;
+}
+```
 
