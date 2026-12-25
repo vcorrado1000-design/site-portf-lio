@@ -1,4 +1,4 @@
-;1[Logo do git]()
+1[Logo do git]()
 
 
 [Bem vindo](#bem-vindo-ao-curso-git-e-github) |
