@@ -39,10 +39,12 @@ Nesse curso voce vai dorminar todo **git** e **github** _do zero ao profissional
 >
 >Segunda area destacada 
 
-**comando para rodar o projeto**
+### comando para rodar o projeto:
+
 ```
 nmp start
 ```
+
 **Exemplo de uso do script:**
 
 ```js
