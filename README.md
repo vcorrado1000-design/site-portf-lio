@@ -1,4 +1,4 @@
-;1[Logo do git]()
+1[Logo do git]()
 
 
 [Bem vindo](#bem-vindo-ao-curso-git-e-github) |
@@ -79,5 +79,8 @@ name | Informar o **nome** do usuario
 size | Para definir o tamanho do campo
 background | Cor do fundo da area em _HEX_
 onPress | Função chamada quando clicar no botão
+<<<<<<< HEAD
 
 [Voltar para o topo](#bem-vindo-ao-curso-git-e-github)
+=======
+>>>>>>> feed3cc17cd324fe2fbbfa095d5c47dc52bb8711
