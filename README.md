@@ -81,6 +81,5 @@ background | Cor do fundo da area em _HEX_
 onPress | Função chamada quando clicar no botão
 <<<<<<< HEAD
 
-[Voltar para o topo](#bem-vindo-ao-curso-git-e-github)
-=======
->>>>>>> feed3cc17cd324fe2fbbfa095d5c47dc52bb8711
+[Voltar para o topo](#modulos)
+
