@@ -5,6 +5,13 @@
 # Bem vindo ao curso Git e Github.
 Nesse curso voce vai dorminar todo **git** e **github** _do zero ao profissional._
 
+**Ultimas updates:**
+- [x] Site responsivo.
+- [ ] Login com facebook.
+- [ ] Pagina sobre a empresa
+
+
+
 ## Modulos:
 * Comecando com GIT.
 * Aprendendo sobre branches.
